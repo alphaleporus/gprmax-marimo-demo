@@ -2,7 +2,7 @@
 
 A read-only marimo notebook that runs in the browser through WebAssembly. It loads two gprMax 4.0.2 runs of the same 2D scene, a metal cylinder buried in a dielectric half-space and the same half-space with no cylinder, and lets you overlay them, subtract the background, apply gain and look at the spectrum.
 
-It is the live demo for the case study on moving gprMax from static plotting scripts to reactive marimo dashboards.
+It is the live demo for my Google Summer of Code 2026 work with gprMax, which moved gprMax from static plotting scripts to reactive marimo dashboards. The full write-up: https://alphaleporus.github.io/gsoc-2026-gprmax/
 
 **Live:** https://alphaleporus.github.io/gprmax-marimo-demo/
 
